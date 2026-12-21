@@ -1,0 +1,17 @@
+
+# Data processing and numerical computing
+numpy==2.5.5
+pandas==3.1.2
+
+# Machine learning
+scikit-learn==1.10.0
+
+# Explainable AI
+shap==0.54.1
+
+# Data visualization
+matplotlib==3.11.2
+plotly==7.2.0
+
+# Interactive dashboard
+streamlit==1.68.0

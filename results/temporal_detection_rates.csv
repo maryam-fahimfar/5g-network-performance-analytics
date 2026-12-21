@@ -1,0 +1,25 @@
+Feature Set,Model,Anomaly Type,Detection Rate
+Static,Isolation Forest,congestion,0.7186440677966102
+Static,Isolation Forest,coverage_loss,0.3923076923076923
+Static,Isolation Forest,interference,0.4612546125461255
+Static,Isolation Forest,normal,0.06205392545598731
+Static,Local Outlier Factor,congestion,0.18983050847457628
+Static,Local Outlier Factor,coverage_loss,0.6230769230769231
+Static,Local Outlier Factor,interference,0.4132841328413284
+Static,Local Outlier Factor,normal,0.06324345757335448
+Static,Random Forest,congestion,0.8372881355932204
+Static,Random Forest,coverage_loss,0.23076923076923078
+Static,Random Forest,interference,0.6125461254612546
+Static,Random Forest,normal,0.01942902458366376
+Temporal,Isolation Forest,congestion,0.6406779661016949
+Temporal,Isolation Forest,coverage_loss,0.5153846153846153
+Temporal,Isolation Forest,interference,0.5793357933579336
+Temporal,Isolation Forest,normal,0.09694686756542427
+Temporal,Local Outlier Factor,congestion,0.17966101694915254
+Temporal,Local Outlier Factor,coverage_loss,0.6230769230769231
+Temporal,Local Outlier Factor,interference,0.5571955719557196
+Temporal,Local Outlier Factor,normal,0.08524980174464711
+Temporal,Random Forest,congestion,0.9864406779661017
+Temporal,Random Forest,coverage_loss,0.5692307692307692
+Temporal,Random Forest,interference,0.8154981549815498
+Temporal,Random Forest,normal,0.019825535289452814

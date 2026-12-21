@@ -1,0 +1,474 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1400" height="960"
+     viewBox="0 0 1400 960"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">5G Network Performance Analytics</title>
+
+  <desc id="description">
+    System architecture showing baseline and advanced
+    analytics, feature engineering, machine learning,
+    explainable AI, quality assurance and visualization.
+  </desc>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8"
+            refX="7" refY="4" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#64748b"/>
+    </marker>
+
+    <style>
+      text {
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      .title {
+        font-size: 34px;
+        font-weight: bold;
+        fill: #0f172a;
+      }
+
+      .subtitle {
+        font-size: 18px;
+        fill: #64748b;
+      }
+
+      .heading {
+        font-size: 19px;
+        font-weight: bold;
+        fill: #1e293b;
+      }
+
+      .detail {
+        font-size: 15px;
+        fill: #475569;
+      }
+
+      .filename {
+        font-size: 13px;
+        fill: #64748b;
+      }
+
+      .baseline {
+        fill: #f1f5f9;
+        stroke: #94a3b8;
+        stroke-width: 2;
+      }
+
+      .data {
+        fill: #eff6ff;
+        stroke: #3b82f6;
+        stroke-width: 2;
+      }
+
+      .model {
+        fill: #f0fdfa;
+        stroke: #0d9488;
+        stroke-width: 2;
+      }
+
+      .xai {
+        fill: #f5f3ff;
+        stroke: #8b5cf6;
+        stroke-width: 2;
+      }
+
+      .output {
+        fill: #f1f5f9;
+        stroke: #475569;
+        stroke-width: 2;
+      }
+
+      .dashboard {
+        fill: #f0fdf4;
+        stroke: #16a34a;
+        stroke-width: 2;
+      }
+
+      .quality {
+        fill: #fffbeb;
+        stroke: #d97706;
+        stroke-width: 2;
+      }
+
+      .flow {
+        fill: none;
+        stroke: #64748b;
+        stroke-width: 2;
+        marker-end: url(#arrow);
+      }
+
+      .dependency {
+        fill: none;
+        stroke: #64748b;
+        stroke-width: 1.8;
+        stroke-dasharray: 6 5;
+        marker-end: url(#arrow);
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+
+  <rect width="1400" height="960"
+        rx="16" fill="#f8fafc"/>
+
+  <!-- Header -->
+
+  <text x="700" y="48"
+        text-anchor="middle" class="title">
+    5G Network Performance Analytics
+  </text>
+
+  <text x="700" y="78"
+        text-anchor="middle" class="subtitle">
+    System Architecture | LTE &amp; 5G NR
+  </text>
+
+  <!-- Baseline dataset -->
+
+  <rect x="30" y="115" width="260" height="120"
+        rx="12" class="baseline"/>
+
+  <text x="160" y="150"
+        text-anchor="middle" class="heading">
+    Baseline Dataset V1
+  </text>
+
+  <text x="160" y="178"
+        text-anchor="middle" class="detail">
+    Historical project artifact
+  </text>
+
+  <text x="160" y="207"
+        text-anchor="middle" class="filename">
+    network_measurements.csv
+  </text>
+
+  <!-- Advanced dataset -->
+
+  <rect x="330" y="115" width="1040" height="120"
+        rx="12" class="data"/>
+
+  <text x="850" y="145"
+        text-anchor="middle" class="heading">
+    Synthetic Dataset Generation — V2
+  </text>
+
+  <text x="850" y="172"
+        text-anchor="middle" class="detail">
+    20,000 measurements | 20 cells | 12 raw columns
+  </text>
+
+  <text x="850" y="195"
+        text-anchor="middle" class="filename">
+    generate_dataset.py
+  </text>
+
+  <text x="850" y="216"
+        text-anchor="middle" class="filename">
+    Output: network_measurements_v2.csv
+  </text>
+
+  <!-- Baseline analytics -->
+
+  <rect x="30" y="280" width="260" height="210"
+        rx="12" class="baseline"/>
+
+  <text x="160" y="315"
+        text-anchor="middle" class="heading">
+    Baseline Analytics
+  </text>
+
+  <text x="160" y="348"
+        text-anchor="middle" class="detail">
+    Network Analysis
+  </text>
+
+  <text x="160" y="378"
+        text-anchor="middle" class="detail">
+    Anomaly Detection
+  </text>
+
+  <text x="160" y="408"
+        text-anchor="middle" class="detail">
+    Model Comparison
+  </text>
+
+  <text x="160" y="438"
+        text-anchor="middle" class="detail">
+    Model Optimization
+  </text>
+
+  <text x="160" y="469"
+        text-anchor="middle" class="filename">
+    Four baseline scripts
+  </text>
+
+  <!-- Feature engineering -->
+
+  <rect x="330" y="280" width="500" height="210"
+        rx="12" class="data"/>
+
+  <text x="580" y="315"
+        text-anchor="middle" class="heading">
+    Feature Engineering
+  </text>
+
+  <text x="580" y="348"
+        text-anchor="middle" class="detail">
+    Physical KPI calculations
+  </text>
+
+  <text x="580" y="378"
+        text-anchor="middle" class="detail">
+    Rolling statistics and temporal deviations
+  </text>
+
+  <text x="580" y="408"
+        text-anchor="middle" class="detail">
+    19,800 samples | 40 processed columns
+  </text>
+
+  <text x="580" y="438"
+        text-anchor="middle" class="detail">
+    10 static / 34 temporal model inputs
+  </text>
+
+  <text x="580" y="469"
+        text-anchor="middle" class="filename">
+    feature_engineering.py
+  </text>
+
+  <!-- Shared utilities -->
+
+  <rect x="870" y="280" width="500" height="210"
+        rx="12" class="data"/>
+
+  <text x="1120" y="315"
+        text-anchor="middle" class="heading">
+    Shared Model Utilities
+  </text>
+
+  <text x="1120" y="348"
+        text-anchor="middle" class="detail">
+    Feature selection
+  </text>
+
+  <text x="1120" y="378"
+        text-anchor="middle" class="detail">
+    Chronological train / validation / test split
+  </text>
+
+  <text x="1120" y="408"
+        text-anchor="middle" class="detail">
+    Training-only feature scaling
+  </text>
+
+  <text x="1120" y="438"
+        text-anchor="middle" class="detail">
+    Validation-based threshold optimization
+  </text>
+
+  <text x="1120" y="469"
+        text-anchor="middle" class="filename">
+    model_utils.py
+  </text>
+
+  <!-- Advanced anomaly detection -->
+
+  <rect x="330" y="550" width="330" height="150"
+        rx="12" class="model"/>
+
+  <text x="495" y="582"
+        text-anchor="middle" class="heading">
+    Anomaly Detection
+  </text>
+
+  <text x="495" y="612"
+        text-anchor="middle" class="detail">
+    Isolation Forest | LOF
+  </text>
+
+  <text x="495" y="637"
+        text-anchor="middle" class="detail">
+    Random Forest
+  </text>
+
+  <text x="495" y="661"
+        text-anchor="middle" class="detail">
+    Static vs. temporal features
+  </text>
+
+  <text x="495" y="686"
+        text-anchor="middle" class="filename">
+    compare_temporal_models.py
+  </text>
+
+  <!-- Root cause classification -->
+
+  <rect x="685" y="550" width="330" height="150"
+        rx="12" class="model"/>
+
+  <text x="850" y="582"
+        text-anchor="middle" class="heading">
+    Root Cause Classification
+  </text>
+
+  <text x="850" y="612"
+        text-anchor="middle" class="detail">
+    Multi-class Random Forest
+  </text>
+
+  <text x="850" y="637"
+        text-anchor="middle" class="detail">
+    Normal | Congestion
+  </text>
+
+  <text x="850" y="661"
+        text-anchor="middle" class="detail">
+    Interference | Coverage Loss
+  </text>
+
+  <text x="850" y="686"
+        text-anchor="middle" class="filename">
+    classify_root_causes.py
+  </text>
+
+  <!-- Explainable AI -->
+
+  <rect x="1040" y="550" width="330" height="150"
+        rx="12" class="xai"/>
+
+  <text x="1205" y="582"
+        text-anchor="middle" class="heading">
+    Explainable AI
+  </text>
+
+  <text x="1205" y="612"
+        text-anchor="middle" class="detail">
+    Random Forest Feature Importance
+  </text>
+
+  <text x="1205" y="637"
+        text-anchor="middle" class="detail">
+    Permutation Importance
+  </text>
+
+  <text x="1205" y="661"
+        text-anchor="middle" class="detail">
+    SHAP Summary &amp; Waterfall
+  </text>
+
+  <text x="1205" y="686"
+        text-anchor="middle" class="filename">
+    explain_model.py
+  </text>
+
+  <!-- Results -->
+
+  <rect x="30" y="750" width="1340" height="70"
+        rx="12" class="output"/>
+
+  <text x="700" y="779"
+        text-anchor="middle" class="heading">
+    Results, Metrics and Visualizations
+  </text>
+
+  <text x="700" y="804"
+        text-anchor="middle" class="detail">
+    CSV outputs | Predictions | Evaluation metrics | PNG figures
+  </text>
+
+  <!-- Dashboard -->
+
+  <rect x="30" y="865" width="850" height="70"
+        rx="12" class="dashboard"/>
+
+  <text x="455" y="893"
+        text-anchor="middle" class="heading">
+    Interactive Streamlit Dashboard
+  </text>
+
+  <text x="455" y="918"
+        text-anchor="middle" class="detail">
+    app.py | Seven analytical pages
+  </text>
+
+  <!-- Quality assurance -->
+
+  <rect x="910" y="865" width="460" height="70"
+        rx="12" class="quality"/>
+
+  <text x="1140" y="893"
+        text-anchor="middle" class="heading">
+    Quality Assurance
+  </text>
+
+  <text x="1140" y="918"
+        text-anchor="middle" class="detail">
+    39 automated tests | Regression verification
+  </text>
+
+  <!-- Data flow connections -->
+
+  <path d="M160 235 V280" class="flow"/>
+
+  <path d="M580 235 V280" class="flow"/>
+
+  <path d="M580 490 V510 H495 V550"
+        class="flow"/>
+
+  <path d="M580 490 V510 H850 V550"
+        class="flow"/>
+
+  <path d="M580 490 V510 H1205 V550"
+        class="flow"/>
+
+  <!-- Shared utility dependencies -->
+
+  <path d="M1120 490 V530 H610 V550"
+        class="dependency"/>
+
+  <path d="M1120 490 V530 H950 V550"
+        class="dependency"/>
+
+  <path d="M1120 490 V530 H1300 V550"
+        class="dependency"/>
+
+  <!-- Results connections -->
+
+  <path d="M160 490 V750" class="flow"/>
+
+  <path d="M495 700 V750" class="flow"/>
+
+  <path d="M850 700 V750" class="flow"/>
+
+  <path d="M1205 700 V750" class="flow"/>
+
+  <path d="M455 820 V865" class="flow"/>
+
+  <!-- Direct dataset access by dashboard -->
+
+  <path d="M1370 175 H1385 V842 H800 V865"
+        class="flow"/>
+
+  <!-- Legend -->
+
+  <line x1="30" y1="100" x2="65" y2="100"
+        stroke="#64748b" stroke-width="2"/>
+
+  <text x="75" y="104" class="filename">
+    Data flow
+  </text>
+
+  <line x1="190" y1="100" x2="225" y2="100"
+        stroke="#64748b" stroke-width="2"
+        stroke-dasharray="6 5"/>
+
+  <text x="235" y="104" class="filename">
+    Shared dependency
+  </text>
+
+</svg>
