@@ -1,4 +1,3 @@
-
 # 5G Network Performance Analytics
 
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
@@ -9,6 +8,8 @@
 ![Data](https://img.shields.io/badge/Dataset-Synthetic-blue)
 ![Domain](https://img.shields.io/badge/Domain-LTE%20%7C%205G%20NR-0369A1)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://5g-network-performance-analytics.streamlit.app)
 
 An end-to-end telecommunications analytics framework integrating
 LTE and 5G NR network performance analysis, domain-informed
@@ -51,8 +52,6 @@ All visualizations are based on synthetic network measurements.
 - [Temporal Network Analysis](docs/screenshots/temporal_analysis.png)
 
 ---
-
-
 
 
 > **Project scope:** Research-oriented engineering prototype
